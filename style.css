@@ -1,0 +1,116 @@
+
+body {
+  background: #ffe4ec;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.chat-container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+  width: 350px;
+  text-align: center;
+}
+
+h1 {
+  color: #ff69b4;
+}
+
+#chat-box {
+  background: #f9f9f9;
+  padding: 10px;
+  border-radius: 15px;
+  height: 200px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+}
+
+.bot-message, .user-message {
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.bot-message {
+  background-color: #ffe4f2;
+  text-align: left;
+}
+
+.user-message {
+  background-color: #d1f7ff;
+  text-align: right;
+}
+
+#user-input {
+  width: 70%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+button {
+  padding: 8px 12px;
+  background-color: #ff69b4;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ff85c1;
+}
+/* style.css */
+
+/* All previous CSS remains same */
+
+.chat-container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+  width: 350px;
+  text-align: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.bot-message, .user-message {
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 10px;
+  animation: fadeInMessage 0.5s ease-in-out;
+}
+
+@keyframes fadeInMessage {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
